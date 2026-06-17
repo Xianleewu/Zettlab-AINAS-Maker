@@ -21,6 +21,7 @@ The repository Markdown files are the source of truth. Use this Wiki to jump to 
 ## Main Topics
 
 - [Run AI models](../docs/zh/ai-models/README.md)
+- [Hardware and built-in LCD](../docs/zh/hardware/README.md)
 - [Apps and services](../docs/zh/apps/README.md)
 - [Docker hardware access](../docs/zh/containers/README.md)
 - [DIY display](../docs/zh/display/README.md)

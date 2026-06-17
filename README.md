@@ -17,6 +17,7 @@ Zettlab AINAS Maker is a community knowledge base for Zettlab AINAS makers: tuto
 | Topic | 中文 | English | 日本語 |
 | --- | --- | --- | --- |
 | Run your own AI models | [运行自己的 AI 模型](docs/zh/ai-models/README.md) | [AI models](docs/en/ai-models/README.md) | [AI モデル](docs/ja/ai-models/README.md) |
+| Hardware and built-in LCD | [硬件与机身可玩性](docs/zh/hardware/README.md) | [Hardware](docs/en/hardware/README.md) | [ハードウェア](docs/ja/hardware/README.md) |
 | Apps and services | [应用安装与玩法](docs/zh/apps/README.md) | [Apps](docs/en/apps/README.md) | [アプリ](docs/ja/apps/README.md) |
 | Docker hardware access | [Docker 访问硬件加速](docs/zh/containers/README.md) | [Containers](docs/en/containers/README.md) | [コンテナ](docs/ja/containers/README.md) |
 | DIY display and dashboard | [DIY 屏幕显示](docs/zh/display/README.md) | [Display](docs/en/display/README.md) | [ディスプレイ](docs/ja/display/README.md) |
@@ -37,6 +38,9 @@ Zettlab AINAS Maker is a community knowledge base for Zettlab AINAS makers: tuto
 | [参考 OpenVINO 在 AINAS 上运行自己的模型](docs/zh/ai-models/openvino.md) | Run custom models on Intel CPU/GPU/NPU and expose them as services. | 中文 |
 | [将 AINAS AI 能力接入 Home Assistant](docs/zh/integrations/homeassistant.md) | Expose AINAS metrics, AI results, and events via MQTT or REST. | 中文 |
 | [将 AINAS AI 能力提供给 Frigate](docs/zh/integrations/frigate.md) | Use AINAS as the detector host or as an external AI service for camera workflows. | 中文 |
+| [机身 640x172 LCD 与 DRM/KMS](docs/zh/hardware/lcd-drm.md) | Probe and render to the built-in LCD through Linux DRM/KMS. | 中文 |
+| [D4/D6 RK3588 玩法](docs/zh/hardware/d4-d6-rk3588.md) | Hardware playbook for RKNPU, MPP, RGA, and DRM/KMS. | 中文 |
+| [Ultra 系列 Core Ultra 5 125H 玩法](docs/zh/hardware/ultra-core-ultra.md) | Hardware playbook for OpenVINO, VAAPI/QSV, Intel GPU/NPU, and DRM/KMS. | 中文 |
 
 ## Shared Cases Index
 
@@ -60,10 +64,12 @@ When a real case is completed, update its status and keep the direct link, for e
 This project keeps Markdown files in the repository as the source of truth:
 
 - `docs/zh/`, `docs/en/`, `docs/ja/`: multilingual documentation source
+- `docs/*/hardware/`: product-line hardware notes and built-in LCD/DRM guides
 - `docs/*/apps/`: application deployment tutorials
 - `docs/*/cases/`: reproducible maker cases
 - `docs/*/integrations/`: integration guides for Home Assistant, Frigate, and other systems
 - `examples/third-party-store/`: example third-party ZPK source index
+- `examples/lcd-drm/`: DRM/KMS probing and test-pattern examples for the built-in LCD
 - `wiki/`: lightweight GitHub Wiki pages that point back to the repository docs
 - `docs/references.md`: official references used by tutorials
 - `CONTRIBUTING.md`: contribution rules and documentation quality checklist

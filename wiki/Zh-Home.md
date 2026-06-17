@@ -15,6 +15,8 @@ Wiki 只作为导航层，正文以仓库中的 Markdown 为准。
 | 总索引 | [README](../README.md) |
 | 中文文档 | [docs/zh](../docs/zh/README.md) |
 | 运行自己的 AI 模型 | [AI 模型](../docs/zh/ai-models/README.md) |
+| 硬件与机身可玩性 | [硬件](../docs/zh/hardware/README.md) |
+| 机身 LCD 与 DRM/KMS | [LCD/DRM](../docs/zh/hardware/lcd-drm.md) |
 | 应用安装与玩法 | [应用](../docs/zh/apps/README.md) |
 | Docker 访问硬件加速 | [容器硬件访问](../docs/zh/containers/README.md) |
 | DIY 屏幕显示 | [屏幕显示](../docs/zh/display/README.md) |

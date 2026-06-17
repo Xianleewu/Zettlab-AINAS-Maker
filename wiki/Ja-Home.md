@@ -15,6 +15,8 @@
 | 全体索引 | [README](../README.md) |
 | 日本語ドキュメント | [docs/ja](../docs/ja/README.md) |
 | AI モデル | [AI モデル](../docs/ja/ai-models/README.md) |
+| ハードウェアと内蔵 LCD | [ハードウェア](../docs/ja/hardware/README.md) |
+| LCD と DRM/KMS | [LCD/DRM](../docs/ja/hardware/lcd-drm.md) |
 | アプリ | [アプリ](../docs/ja/apps/README.md) |
 | Docker ハードウェアアクセス | [コンテナ](../docs/ja/containers/README.md) |
 | DIY ディスプレイ | [ディスプレイ](../docs/ja/display/README.md) |

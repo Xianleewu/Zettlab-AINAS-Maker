@@ -7,6 +7,7 @@ This is the English documentation entry for Zettlab AINAS Maker. English pages a
 | Topic | Description |
 | --- | --- |
 | [AI models](ai-models/README.md) | Model formats, inference backends, runtime layout, and validation |
+| [Hardware](hardware/README.md) | D4/D6 RK3588, Ultra Core Ultra 5 125H, built-in LCD, DRM/KMS |
 | [Apps](apps/README.md) | Immich, Jellyfin, Frigate, and other maker apps |
 | [Containers](containers/README.md) | Docker access to NPU, GPU, MPP, RGA, devices, and permissions |
 | [Display](display/README.md) | HDMI, SPI/I2C screens, dashboards, and autostart |
@@ -27,6 +28,7 @@ This is the English documentation entry for Zettlab AINAS Maker. English pages a
 | [RKNN model zoo](ai-models/rknn-model-zoo.md) | Convert and run custom models on Rockchip NPU |
 | [OpenVINO](ai-models/openvino.md) | Run custom models on Intel CPU/GPU/NPU |
 | [Home Assistant](integrations/homeassistant.md) | Expose AINAS AI metrics and events via MQTT or REST |
+| [Built-in LCD and DRM/KMS](hardware/lcd-drm.md) | Probe and render to the built-in 640x172 LCD |
 
 ## Shared Cases
 

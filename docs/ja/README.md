@@ -7,6 +7,7 @@
 | トピック | 説明 |
 | --- | --- |
 | [AI モデル](ai-models/README.md) | モデル形式、推論バックエンド、実行構成、検証 |
+| [ハードウェア](hardware/README.md) | D4/D6 RK3588、Ultra Core Ultra 5 125H、内蔵 LCD、DRM/KMS |
 | [アプリ](apps/README.md) | Immich、Jellyfin、Frigate など |
 | [コンテナ](containers/README.md) | Docker から NPU、GPU、MPP、RGA などへアクセスする方法 |
 | [ディスプレイ](display/README.md) | HDMI、SPI/I2C 画面、ダッシュボード、自動起動 |
@@ -27,6 +28,7 @@
 | [RKNN model zoo](ai-models/rknn-model-zoo.md) | Rockchip NPU でカスタムモデルを実行 |
 | [OpenVINO](ai-models/openvino.md) | Intel CPU/GPU/NPU でカスタムモデルを実行 |
 | [Home Assistant](integrations/homeassistant.md) | MQTT または REST で AINAS AI の状態とイベントを公開 |
+| [内蔵 LCD と DRM/KMS](hardware/lcd-drm.md) | 内蔵 640x172 LCD の探測と描画 |
 
 ## 共有事例
 

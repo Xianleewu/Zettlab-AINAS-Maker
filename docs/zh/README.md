@@ -7,6 +7,7 @@
 | 主题 | 说明 |
 | --- | --- |
 | [运行自己的 AI 模型](ai-models/README.md) | 模型格式、推理后端、目录组织、性能验证 |
+| [硬件与机身可玩性](hardware/README.md) | D4/D6 RK3588、Ultra Core Ultra 5 125H、640x172 LCD、DRM/KMS |
 | [应用安装与玩法](apps/README.md) | Immich、Jellyfin、Frigate 等常见玩家应用 |
 | [Docker 访问硬件加速](containers/README.md) | NPU/GPU/MPP/RGA 设备透传、权限、compose 示例 |
 | [DIY 屏幕显示](display/README.md) | 小屏、HDMI、SPI/I2C、状态面板和自启动 |
@@ -28,6 +29,9 @@
 | [参考 OpenVINO 在 AINAS 上运行自己的模型](ai-models/openvino.md) | 在 Intel CPU/GPU/NPU 上运行自有模型 |
 | [将 AINAS AI 能力接入 Home Assistant](integrations/homeassistant.md) | 通过 MQTT 或 REST 暴露状态、事件和 AI 结果 |
 | [将 AINAS AI 能力提供给 Frigate](integrations/frigate.md) | AINAS 作为检测主机或外部 AI 服务 |
+| [机身 640x172 LCD 与 DRM/KMS](hardware/lcd-drm.md) | 探测和渲染机身 LCD，包含 C 语言 KMS 示例 |
+| [D4/D6 RK3588 玩法](hardware/d4-d6-rk3588.md) | RKNPU、MPP、RGA、DRM/KMS 硬件玩法 |
+| [Ultra 系列 Core Ultra 5 125H 玩法](hardware/ultra-core-ultra.md) | OpenVINO、VAAPI/QSV、Intel GPU/NPU、DRM/KMS 玩法 |
 
 ## 分享案例索引
 

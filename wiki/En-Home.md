@@ -15,6 +15,8 @@ This Wiki is only a navigation layer. Repository Markdown files are the source o
 | Main index | [README](../README.md) |
 | English docs | [docs/en](../docs/en/README.md) |
 | AI models | [AI models](../docs/en/ai-models/README.md) |
+| Hardware and built-in LCD | [Hardware](../docs/en/hardware/README.md) |
+| LCD and DRM/KMS | [LCD/DRM](../docs/en/hardware/lcd-drm.md) |
 | Apps | [Apps](../docs/en/apps/README.md) |
 | Docker hardware access | [Containers](../docs/en/containers/README.md) |
 | DIY display | [Display](../docs/en/display/README.md) |

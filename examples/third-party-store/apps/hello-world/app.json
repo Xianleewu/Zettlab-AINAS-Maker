@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1",
+  "id": "hello-world",
+  "name": "Hello World",
+  "version": "1.0.0",
+  "summary": "A minimal ZPK app for testing third-party import.",
+  "description": "This app demonstrates how a third-party ZPK can be listed in a community source.",
+  "developer": {
+    "name": "Example Maintainer",
+    "url": "https://github.com/example"
+  },
+  "homepage": "https://github.com/example/ainas-zpk-store/tree/main/apps/hello-world",
+  "source": "https://github.com/example/hello-world-zpk",
+  "license": "MIT",
+  "ainas": {
+    "min_version": "TBD",
+    "tested_versions": ["TBD"]
+  },
+  "permissions": {
+    "network": true,
+    "ports": [8080],
+    "storage": ["app_data"],
+    "devices": []
+  },
+  "release": {
+    "zpk_url": "https://github.com/example/ainas-zpk-store/releases/download/hello-world-1.0.0/hello-world-1.0.0.zpk",
+    "sha256": "TBD",
+    "size": 0,
+    "changelog": "Initial release."
+  },
+  "screenshots": []
+}
+
